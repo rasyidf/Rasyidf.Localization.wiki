@@ -1,6 +1,6 @@
 After installing and loading th assembly, add namespace in the xaml 
 ``` xml
-xmlns:rf="http://rasyidf.github.io/Localisation"
+xmlns:rf="http://rasyidf.github.io/Localization"
 ```
 all set, now you can implement Binding in any XAML like this:
 
